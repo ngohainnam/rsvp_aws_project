@@ -1,0 +1,9 @@
+{
+  "name": "rsvp_project",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.679.0",
+    "mysql2": "^3.11.0"
+  }
+}
